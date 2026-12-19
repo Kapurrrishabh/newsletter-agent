@@ -1,0 +1,12 @@
+langgraph>=0.4
+langchain>=0.3
+langchain-core>=0.3
+langchain-anthropic        # swap for langchain-openai / langchain-google-genai / langchain-ollama
+pydantic>=2
+python-dotenv
+requests
+beautifulsoup4
+feedparser
+ddgs
+jinja2
+streamlit>=1.37
